@@ -1,5 +1,5 @@
 # 规则名称: AdGuardChinese
-# 规则统计: 6049
+# 规则统计: 6059
 
 domain_suffix_set:
   - 002777.xyz
@@ -750,6 +750,7 @@ domain_suffix_set:
   - 7k4c36c1r.com
   - 7klc3u75r.com
   - 7kqn7qz4g4.com
+  - 7kyqz7yew.com
   - 7lavkpncj.com
   - 7magjd84rd.com
   - 7mus3aqqv.com
@@ -766,6 +767,7 @@ domain_suffix_set:
   - 7ryx7ph5y.com
   - 7s7bvoungt.com
   - 7s8z7w24u.com
+  - 7tbs5iz3q6.com
   - 7tshsz6k1.com
   - 7u7jwonbf.com
   - 7ue931y0gn.com
@@ -1283,6 +1285,7 @@ domain_suffix_set:
   - avqb7vrufi.com
   - avspda.xyz
   - awcecrod.com
+  - awej1m7rwu.com
   - awifi.cn
   - awp8r0f7q.com
   - ax.ifeng.com
@@ -2180,6 +2183,7 @@ domain_suffix_set:
   - enwwlcrxi.com
   - eo2eaqg5no.com
   - epalepnn55.com
+  - epfbzwz7ni.com
   - ephothuwi.com
   - eq9qnbh53.com
   - eqcwxenk7.com
@@ -3652,6 +3656,7 @@ domain_suffix_set:
   - mm.nwell.net
   - mm.paizi.net
   - mm.wxc.cc
+  - mmawgksv3.com
   - mn3hdpe1y.com
   - mnnmnn.com
   - mnwor.xuanlishi.com
@@ -4023,6 +4028,7 @@ domain_suffix_set:
   - p78vz5tcho.com
   - p7w3bmhmns.com
   - p8u.hinet.net
+  - p8v8ww8rs.com
   - p99c3kwxg.com
   - pa4u6c6lqv.com
   - pagechoice.net
@@ -4064,6 +4070,7 @@ domain_suffix_set:
   - periscope73.com
   - periscope80.com
   - permissible67.com
+  - permutation63.com
   - pfac2u4n5.com
   - pfh01c50p.com
   - pfk94y5ke.com
@@ -4284,6 +4291,7 @@ domain_suffix_set:
   - qirloith.com
   - qirqritp.com
   - qiv532lr6.com
+  - qixw9yf7wy.com
   - qiydigatu.com
   - qiyeb.iaskbus.com
   - qiyegongqiu1.qiyegongqiu.com
@@ -4592,6 +4600,7 @@ domain_suffix_set:
   - sdd.hi1718.com
   - sdgugmgkcwtaij.com
   - sdnc.top
+  - sdveio8xk2.com
   - seaquake54.com
   - secondly74.com
   - secretaire97.com
@@ -4829,6 +4838,7 @@ domain_suffix_set:
   - thvptb.icu
   - ti1nmd09a.com
   - tianji520.cn
+  - tibjwishrj.icu
   - tiexing.com
   - tigfvdr.com
   - tightrope23.com
