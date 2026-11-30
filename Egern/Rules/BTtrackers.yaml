@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 118
+# 规则统计: 117
 
 no_resolve: true
 domain_set:
@@ -19,7 +19,6 @@ domain_set:
   - hidden.torrentonline.cc
   - ht.therarbg.to
   - ipv4announce.sktorrent.eu
-  - kolankoalastree.newtrackon.co.nz
   - mail.segso.net
   - martin-gebhardt.eu
   - ns575949.ip-51-222-82.net
@@ -49,6 +48,7 @@ domain_set:
   - tr.burnabyhighstar.com
   - tr.highstar.shop
   - tr.nyacat.pw
+  - tr3.ysagin.top
   - tr4ck3r.duckdns.org
   - track3r.site
   - tracker-udp.gbitt.info
@@ -74,8 +74,8 @@ domain_set:
   - tracker.foreverpirates.co
   - tracker.gmi.gd
   - tracker.ilibr.org
-  - tracker.internetwarriors.net
   - tracker.ixuexi.click
+  - tracker.jdx3.org
   - tracker.kuroy.me
   - tracker.mywaifu.best
   - tracker.nekomi.cn
@@ -94,10 +94,10 @@ domain_set:
   - tracker.skynetcloud.site
   - tracker.skyts.net
   - tracker.t-rb.org
-  - tracker.theoks.net
   - tracker.torrent.eu.org
   - tracker.torrents.observer
   - tracker.transfur.org
+  - tracker.tryhackx.org
   - tracker.vectahosting.eu
   - tracker.waaa.moe
   - tracker.wildkat.net
@@ -113,7 +113,6 @@ domain_set:
   - tracker3.itzmx.com
   - tracker4.itzmx.com
   - v2.iperson.xyz
-  - whybother.torrentonline.cc
   - www.wareztorrent.com
 ip_cidr_set:
   - 207.241.226.111/32
