@@ -1,10 +1,11 @@
 # 规则名称: BTtrackers
-# 规则统计: 117
+# 规则统计: 120
 
 DOMAIN,004430.xyz
 DOMAIN,1.tracker.eu.org
 DOMAIN,1337.abcvg.info
 DOMAIN,admin.52ywp.com
+DOMAIN,anime-tracker.aruku.kro.kr
 DOMAIN,announce.augrains.com
 DOMAIN,archive.torrentonline.cc
 DOMAIN,bittorrent-tracker.e-n-c-r-y-p-t.net
@@ -14,9 +15,10 @@ DOMAIN,discover.curiousfacts.blog
 DOMAIN,evan.im
 DOMAIN,exodus.desync.com
 DOMAIN,explodie.org
-DOMAIN,hidden.torrentonline.cc
 DOMAIN,ht.therarbg.to
 DOMAIN,ipv4announce.sktorrent.eu
+DOMAIN,ipv6.govt.hu
+DOMAIN,kolankoalastree.newtrackon.co.nz
 DOMAIN,mail.segso.net
 DOMAIN,martin-gebhardt.eu
 DOMAIN,ns575949.ip-51-222-82.net
@@ -67,13 +69,16 @@ DOMAIN,tracker.dler.org
 DOMAIN,tracker.ducks.party
 DOMAIN,tracker.edkj.club
 DOMAIN,tracker.evergarden.uk
+DOMAIN,tracker.farted.net
 DOMAIN,tracker.filemail.com
 DOMAIN,tracker.flatuslifir.is
+DOMAIN,tracker.fnix.net
 DOMAIN,tracker.foreverpirates.co
 DOMAIN,tracker.gmi.gd
 DOMAIN,tracker.ilibr.org
 DOMAIN,tracker.ixuexi.click
 DOMAIN,tracker.jdx3.org
+DOMAIN,tracker.k.vu
 DOMAIN,tracker.kuroy.me
 DOMAIN,tracker.mywaifu.best
 DOMAIN,tracker.nekomi.cn
@@ -95,13 +100,11 @@ DOMAIN,tracker.t-rb.org
 DOMAIN,tracker.torrent.eu.org
 DOMAIN,tracker.torrents.observer
 DOMAIN,tracker.transfur.org
-DOMAIN,tracker.tryhackx.org
 DOMAIN,tracker.vectahosting.eu
 DOMAIN,tracker.waaa.moe
 DOMAIN,tracker.wildkat.net
 DOMAIN,tracker.willy.pro
 DOMAIN,tracker.xn--djrq4gl4hvoi.top
-DOMAIN,tracker.yume-hatsuyuki.moe
 DOMAIN,tracker.zhuqiy.com
 DOMAIN,tracker.zhuqiy.dgj055.icu
 DOMAIN,tracker1.520.jp

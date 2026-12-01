@@ -1,9 +1,9 @@
 # 规则名称: Proxy
-# 规则统计: 1366
+# 规则统计: 1367
 
 no_resolve: true
 domain_set:
-  - 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - api.avax.network
   - api.sprig.com
   - api2.amplitude.com
@@ -952,6 +952,7 @@ domain_suffix_set:
   - probit.com
   - producthunt.com
   - prometheus.io
+  - propertyguru.com
   - proporn.com
   - proton.me
   - protonweb.com

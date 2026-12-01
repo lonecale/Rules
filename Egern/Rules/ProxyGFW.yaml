@@ -1,9 +1,9 @@
 # 规则名称: ProxyGFW
-# 规则统计: 7956
+# 规则统计: 7957
 
 no_resolve: true
 domain_set:
-  - 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - ai.google.dev
   - aistudio.google.com
   - api.githubcopilot.com
@@ -5348,6 +5348,7 @@ domain_suffix_set:
   - project-syndicate.org
   - prometheus.io
   - prompthero.com
+  - propertyguru.com
   - proporn.com
   - prosciana.com
   - prosiben.de
