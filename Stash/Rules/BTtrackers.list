@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 120
+# 规则统计: 122
 
 DOMAIN,004430.xyz
 DOMAIN,1.tracker.eu.org
@@ -15,6 +15,7 @@ DOMAIN,discover.curiousfacts.blog
 DOMAIN,evan.im
 DOMAIN,exodus.desync.com
 DOMAIN,explodie.org
+DOMAIN,hidden.torrentonline.cc
 DOMAIN,ht.therarbg.to
 DOMAIN,ipv4announce.sktorrent.eu
 DOMAIN,ipv6.govt.hu
@@ -45,7 +46,6 @@ DOMAIN,t2.itrus.su
 DOMAIN,torrent.tracker.durukanbal.com
 DOMAIN,torrentsmd.com
 DOMAIN,tr.abiir.top
-DOMAIN,tr.burnabyhighstar.com
 DOMAIN,tr.highstar.shop
 DOMAIN,tr.nyacat.pw
 DOMAIN,tr3.ysagin.top
@@ -72,10 +72,10 @@ DOMAIN,tracker.evergarden.uk
 DOMAIN,tracker.farted.net
 DOMAIN,tracker.filemail.com
 DOMAIN,tracker.flatuslifir.is
-DOMAIN,tracker.fnix.net
 DOMAIN,tracker.foreverpirates.co
 DOMAIN,tracker.gmi.gd
 DOMAIN,tracker.ilibr.org
+DOMAIN,tracker.internetwarriors.net
 DOMAIN,tracker.ixuexi.click
 DOMAIN,tracker.jdx3.org
 DOMAIN,tracker.k.vu
@@ -100,11 +100,13 @@ DOMAIN,tracker.t-rb.org
 DOMAIN,tracker.torrent.eu.org
 DOMAIN,tracker.torrents.observer
 DOMAIN,tracker.transfur.org
+DOMAIN,tracker.tryhackx.org
 DOMAIN,tracker.vectahosting.eu
 DOMAIN,tracker.waaa.moe
 DOMAIN,tracker.wildkat.net
 DOMAIN,tracker.willy.pro
 DOMAIN,tracker.xn--djrq4gl4hvoi.top
+DOMAIN,tracker.yume-hatsuyuki.moe
 DOMAIN,tracker.zhuqiy.com
 DOMAIN,tracker.zhuqiy.dgj055.icu
 DOMAIN,tracker1.520.jp
