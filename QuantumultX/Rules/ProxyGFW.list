@@ -1,5 +1,5 @@
 # 规则名称: ProxyGFW
-# 规则统计: 7958
+# 规则统计: 7959
 
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,ProxyGFW
 HOST,ai.google.dev,ProxyGFW
@@ -5896,6 +5896,7 @@ HOST-SUFFIX,simpleswap.io,ProxyGFW
 HOST-SUFFIX,simplex.chat,ProxyGFW
 HOST-SUFFIX,sina.com.hk,ProxyGFW
 HOST-SUFFIX,sinchew.com.my,ProxyGFW
+HOST-SUFFIX,singaporeair.com,ProxyGFW
 HOST-SUFFIX,singaporepools.com.sg,ProxyGFW
 HOST-SUFFIX,singfortibet.com,ProxyGFW
 HOST-SUFFIX,singlelogin.se,ProxyGFW

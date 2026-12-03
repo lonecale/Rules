@@ -1009,6 +1009,7 @@
 - [meizu](rules/meizu.txt)
 - [messenger](rules/messenger.txt)
 - [meta-ads](rules/meta-ads.txt)
+- [meta-ai](rules/meta-ai.txt)
 - [meta](rules/meta.txt)
 - [metabrainz](rules/metabrainz.txt)
 - [metacritic](rules/metacritic.txt)
