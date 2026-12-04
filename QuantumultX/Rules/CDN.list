@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4784
+# 规则统计: 4785
 
 HOST,0x0.st,CDN
 HOST,3dna.nationbuilder.com,CDN
@@ -1316,6 +1316,7 @@ HOST,dev.visualwebsiteoptimizer.com,CDN
 HOST,devicons.railway.com,CDN
 HOST,devnull.perfops.net,CDN
 HOST,dh-site.b-cdn.net,CDN
+HOST,digitalassets.tesla.com,CDN
 HOST,digitalhub.fifa.com,CDN
 HOST,dims.apnews.com,CDN
 HOST,disco-static.productessentials.app,CDN
