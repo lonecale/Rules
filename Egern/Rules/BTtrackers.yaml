@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 123
+# 规则统计: 124
 
 no_resolve: true
 domain_set:
@@ -73,6 +73,7 @@ domain_set:
   - tracker.evergarden.uk
   - tracker.farted.net
   - tracker.filemail.com
+  - tracker.flatuslifir.is
   - tracker.fnix.net
   - tracker.foreverpirates.co
   - tracker.gmi.gd

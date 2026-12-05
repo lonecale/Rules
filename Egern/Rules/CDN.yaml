@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4785
+# 规则统计: 4786
 
 domain_set:
   - 0x0.st
@@ -1718,6 +1718,7 @@ domain_set:
   - images.applegamingwiki.com
   - images.arigatotravel.com
   - images.axios.com
+  - images.barrons.com
   - images.bfmtv.com
   - images.blackmagicdesign.com
   - images.blockscan.com

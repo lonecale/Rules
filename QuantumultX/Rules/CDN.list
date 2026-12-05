@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4785
+# 规则统计: 4786
 
 HOST,0x0.st,CDN
 HOST,3dna.nationbuilder.com,CDN
@@ -1717,6 +1717,7 @@ HOST,images.anandtech.com,CDN
 HOST,images.applegamingwiki.com,CDN
 HOST,images.arigatotravel.com,CDN
 HOST,images.axios.com,CDN
+HOST,images.barrons.com,CDN
 HOST,images.bfmtv.com,CDN
 HOST,images.blackmagicdesign.com,CDN
 HOST,images.blockscan.com,CDN
