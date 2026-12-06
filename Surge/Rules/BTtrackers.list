@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 124
+# 规则统计: 126
 
 DOMAIN,004430.xyz
 DOMAIN,1.tracker.eu.org
@@ -36,6 +36,7 @@ DOMAIN,retracker.hotplug.ru
 DOMAIN,retracker01-msk-virt.corbina.net
 DOMAIN,seedpeer.net
 DOMAIN,stairs.lat
+DOMAIN,static.nyap2p.com
 DOMAIN,su-data.com
 DOMAIN,t.213891.xyz
 DOMAIN,t.overflow.biz
@@ -45,10 +46,10 @@ DOMAIN,t2.itrus.su
 DOMAIN,torrent.tracker.durukanbal.com
 DOMAIN,torrentsmd.com
 DOMAIN,tr.abiir.top
+DOMAIN,tr.abir.ga
 DOMAIN,tr.burnabyhighstar.com
 DOMAIN,tr.highstar.shop
 DOMAIN,tr.nyacat.pw
-DOMAIN,tr3.ysagin.top
 DOMAIN,tr4ck3r.duckdns.org
 DOMAIN,track3r.site
 DOMAIN,tracker-udp.gbitt.info
@@ -70,10 +71,11 @@ DOMAIN,tracker.ducks.party
 DOMAIN,tracker.edkj.club
 DOMAIN,tracker.evergarden.uk
 DOMAIN,tracker.farted.net
+DOMAIN,tracker.fastpeer.top
 DOMAIN,tracker.filemail.com
-DOMAIN,tracker.flatuslifir.is
 DOMAIN,tracker.fnix.net
 DOMAIN,tracker.foreverpirates.co
+DOMAIN,tracker.gcrenwp.top
 DOMAIN,tracker.gmi.gd
 DOMAIN,tracker.ilibr.org
 DOMAIN,tracker.internetwarriors.net
@@ -99,7 +101,6 @@ DOMAIN,tracker.skynetcloud.site
 DOMAIN,tracker.skyts.net
 DOMAIN,tracker.startwork.cv
 DOMAIN,tracker.t-rb.org
-DOMAIN,tracker.theoks.net
 DOMAIN,tracker.torrent.eu.org
 DOMAIN,tracker.torrents.observer
 DOMAIN,tracker.transfur.org
@@ -116,6 +117,7 @@ DOMAIN,tracker2.dler.org
 DOMAIN,tracker2.itzmx.com
 DOMAIN,tracker3.itzmx.com
 DOMAIN,tracker4.itzmx.com
+DOMAIN,tycho.sytes.net
 DOMAIN,v2.iperson.xyz
 DOMAIN,whybother.torrentonline.cc
 DOMAIN,www.wareztorrent.com
