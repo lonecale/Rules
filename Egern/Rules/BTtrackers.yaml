@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 129
+# 规则统计: 130
 
 no_resolve: true
 domain_set:
@@ -53,6 +53,7 @@ domain_set:
   - tr.burnabyhighstar.com
   - tr.highstar.shop
   - tr.nyacat.pw
+  - tr3.ysagin.top
   - tr4ck3r.duckdns.org
   - track3r.site
   - tracker-udp.gbitt.info
