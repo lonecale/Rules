@@ -14,7 +14,6 @@ domain_set:
   - bt1.archive.org
   - bt2.archive.org
   - discover.curiousfacts.blog
-  - edgev.duckdns.org
   - evan.im
   - exodus.desync.com
   - explodie.org
@@ -37,6 +36,7 @@ domain_set:
   - opentracker2.lain.moscow
   - p4p.arenabg.com
   - retracker.hotplug.ru
+  - retracker01-msk-virt.corbina.net
   - seedpeer.net
   - stairs.lat
   - static.nyap2p.com
@@ -53,7 +53,6 @@ domain_set:
   - tr.burnabyhighstar.com
   - tr.highstar.shop
   - tr.nyacat.pw
-  - tr3.ysagin.top
   - tr4ck3r.duckdns.org
   - track3r.site
   - tracker-udp.gbitt.info
@@ -67,7 +66,6 @@ domain_set:
   - tracker.bunk.im
   - tracker.cn.nyaa.net
   - tracker.corpscorp.online
-  - tracker.cyberia.is
   - tracker.dhitechnical.com
   - tracker.dler.com
   - tracker.dler.org
@@ -114,6 +112,7 @@ domain_set:
   - tracker.vectahosting.eu
   - tracker.wildkat.net
   - tracker.willy.pro
+  - tracker.xn--djrq4gl4hvoi.top
   - tracker.yume-hatsuyuki.moe
   - tracker.zhuqiy.dgj055.icu
   - tracker1.520.jp
@@ -125,6 +124,7 @@ domain_set:
   - tycho.sytes.net
   - v2.iperson.xyz
   - whybother.torrentonline.cc
+  - www.all4nothin.net
   - www.wareztorrent.com
 ip_cidr_set:
   - 207.241.226.111/32
