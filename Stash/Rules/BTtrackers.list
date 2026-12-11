@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 130
+# 规则统计: 128
 
 DOMAIN,004430.xyz
 DOMAIN,1.tracker.eu.org
@@ -74,7 +74,6 @@ DOMAIN,tracker.evergarden.uk
 DOMAIN,tracker.farted.net
 DOMAIN,tracker.fastpeer.top
 DOMAIN,tracker.filemail.com
-DOMAIN,tracker.flatuslifir.is
 DOMAIN,tracker.fnix.net
 DOMAIN,tracker.foreverpirates.co
 DOMAIN,tracker.gcrenwp.top
@@ -123,7 +122,6 @@ DOMAIN,tracker4.itzmx.com
 DOMAIN,tycho.sytes.net
 DOMAIN,v2.iperson.xyz
 DOMAIN,whybother.torrentonline.cc
-DOMAIN,www.all4nothin.net
 DOMAIN,www.wareztorrent.com
 IP-CIDR,207.241.226.111/32,no-resolve
 IP-CIDR,207.241.231.226/32,no-resolve
