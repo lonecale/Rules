@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 128
+# 规则统计: 125
 
 HOST,004430.xyz,BTtrackers
 HOST,1.tracker.eu.org,BTtrackers
@@ -18,7 +18,6 @@ HOST,explodie.org,BTtrackers
 HOST,hidden.torrentonline.cc,BTtrackers
 HOST,ht.therarbg.to,BTtrackers
 HOST,ipv4announce.sktorrent.eu,BTtrackers
-HOST,ipv6.govt.hu,BTtrackers
 HOST,kolankoalastree.newtrackon.co.nz,BTtrackers
 HOST,mail.segso.net,BTtrackers
 HOST,martin-gebhardt.eu,BTtrackers
@@ -71,7 +70,6 @@ HOST,tracker.dler.org,BTtrackers
 HOST,tracker.ducks.party,BTtrackers
 HOST,tracker.edkj.club,BTtrackers
 HOST,tracker.evergarden.uk,BTtrackers
-HOST,tracker.farted.net,BTtrackers
 HOST,tracker.fastpeer.top,BTtrackers
 HOST,tracker.filemail.com,BTtrackers
 HOST,tracker.fnix.net,BTtrackers
@@ -82,7 +80,6 @@ HOST,tracker.ilibr.org,BTtrackers
 HOST,tracker.internetwarriors.net,BTtrackers
 HOST,tracker.ixuexi.click,BTtrackers
 HOST,tracker.jdx3.org,BTtrackers
-HOST,tracker.k.vu,BTtrackers
 HOST,tracker.kuroy.me,BTtrackers
 HOST,tracker.mywaifu.best,BTtrackers
 HOST,tracker.nekomi.cn,BTtrackers

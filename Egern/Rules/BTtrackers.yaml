@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 128
+# 规则统计: 125
 
 no_resolve: true
 domain_set:
@@ -20,7 +20,6 @@ domain_set:
   - hidden.torrentonline.cc
   - ht.therarbg.to
   - ipv4announce.sktorrent.eu
-  - ipv6.govt.hu
   - kolankoalastree.newtrackon.co.nz
   - mail.segso.net
   - martin-gebhardt.eu
@@ -73,7 +72,6 @@ domain_set:
   - tracker.ducks.party
   - tracker.edkj.club
   - tracker.evergarden.uk
-  - tracker.farted.net
   - tracker.fastpeer.top
   - tracker.filemail.com
   - tracker.fnix.net
@@ -84,7 +82,6 @@ domain_set:
   - tracker.internetwarriors.net
   - tracker.ixuexi.click
   - tracker.jdx3.org
-  - tracker.k.vu
   - tracker.kuroy.me
   - tracker.mywaifu.best
   - tracker.nekomi.cn
