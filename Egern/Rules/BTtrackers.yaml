@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 125
+# 规则统计: 123
 
 no_resolve: true
 domain_set:
@@ -17,7 +17,6 @@ domain_set:
   - evan.im
   - exodus.desync.com
   - explodie.org
-  - hidden.torrentonline.cc
   - ht.therarbg.to
   - ipv4announce.sktorrent.eu
   - kolankoalastree.newtrackon.co.nz
@@ -31,8 +30,6 @@ domain_set:
   - open.tracker.cl
   - open.tracker.ink
   - opentor.org
-  - opentracker.lain.moscow
-  - opentracker2.lain.moscow
   - p4p.arenabg.com
   - retracker.hotplug.ru
   - retracker01-msk-virt.corbina.net
@@ -48,6 +45,7 @@ domain_set:
   - torrent.tracker.durukanbal.com
   - torrentsmd.com
   - tr.abiir.top
+  - tr.abir.ga
   - tr.btube3.com
   - tr.burnabyhighstar.com
   - tr.highstar.shop
@@ -74,6 +72,7 @@ domain_set:
   - tracker.evergarden.uk
   - tracker.fastpeer.top
   - tracker.filemail.com
+  - tracker.flatuslifir.is
   - tracker.fnix.net
   - tracker.foreverpirates.co
   - tracker.gcrenwp.top
@@ -101,7 +100,6 @@ domain_set:
   - tracker.skyts.net
   - tracker.startwork.cv
   - tracker.t-rb.org
-  - tracker.theoks.net
   - tracker.torrent.eu.org
   - tracker.torrents.observer
   - tracker.transfur.org
