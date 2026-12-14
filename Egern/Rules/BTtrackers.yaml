@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 123
+# 规则统计: 128
 
 no_resolve: true
 domain_set:
@@ -14,9 +14,11 @@ domain_set:
   - bt1.archive.org
   - bt2.archive.org
   - discover.curiousfacts.blog
+  - edgev.duckdns.org
   - evan.im
   - exodus.desync.com
   - explodie.org
+  - hidden.torrentonline.cc
   - ht.therarbg.to
   - ipv4announce.sktorrent.eu
   - kolankoalastree.newtrackon.co.nz
@@ -30,6 +32,8 @@ domain_set:
   - open.tracker.cl
   - open.tracker.ink
   - opentor.org
+  - opentracker.lain.moscow
+  - opentracker2.lain.moscow
   - p4p.arenabg.com
   - retracker.hotplug.ru
   - retracker01-msk-virt.corbina.net
@@ -50,7 +54,6 @@ domain_set:
   - tr.burnabyhighstar.com
   - tr.highstar.shop
   - tr.nyacat.pw
-  - tr3.ysagin.top
   - tr4ck3r.duckdns.org
   - track3r.site
   - tracker-udp.gbitt.info
@@ -58,7 +61,6 @@ domain_set:
   - tracker.23794.top
   - tracker.7471.top
   - tracker.aburaya.live
-  - tracker.alt.cx
   - tracker.augrains.com
   - tracker.bittor.pw
   - tracker.bunk.im
@@ -82,6 +84,7 @@ domain_set:
   - tracker.ixuexi.click
   - tracker.jdx3.org
   - tracker.kuroy.me
+  - tracker.linvk.com
   - tracker.mywaifu.best
   - tracker.nekomi.cn
   - tracker.nyaa.net
@@ -109,6 +112,7 @@ domain_set:
   - tracker.willy.pro
   - tracker.xn--djrq4gl4hvoi.top
   - tracker.yume-hatsuyuki.moe
+  - tracker.zhuqiy.com
   - tracker.zhuqiy.dgj055.icu
   - tracker1.520.jp
   - tracker1.itzmx.com
@@ -117,6 +121,7 @@ domain_set:
   - tracker3.itzmx.com
   - tracker4.itzmx.com
   - tycho.sytes.net
+  - udp.tracker.linvk.com
   - v2.iperson.xyz
   - whybother.torrentonline.cc
   - www.wareztorrent.com

@@ -1,5 +1,5 @@
 # 规则名称: AdGuardChinese
-# 规则统计: 6145
+# 规则统计: 6156
 
 domain_suffix_set:
   - 002777.xyz
@@ -24,6 +24,7 @@ domain_suffix_set:
   - 06evyxnibl.com
   - 06f2egypr.com
   - 06hkgn0jl3.com
+  - 06t61ogyqt.com
   - 0755rc.com
   - 078pwrxpbg.com
   - 08137tabw.com
@@ -443,7 +444,9 @@ domain_suffix_set:
   - 3x1ry6we9.com
   - 3xeedcdci.com
   - 3xeo00tqz.com
+  - 3yj762zel0.com
   - 3ylj411rdn.com
+  - 40c0tbqi5f.com
   - 40nao7anx6.com
   - 40vhwswtr6.com
   - 412dyo1ef.com
@@ -1726,6 +1729,7 @@ domain_suffix_set:
   - cengqinglin.cn
   - ceremony79.com
   - cf7xvu3z6z.com
+  - cfq892pkj.com
   - cfssi03yg3.com
   - cftiqxg3mp.com
   - cg38hrusov.com
@@ -2128,6 +2132,7 @@ domain_suffix_set:
   - dyv86qq19o.com
   - dz6xqe19d2.com
   - dzihsqn.icu
+  - dzpk40da28.com
   - dzz8yyd41.com
   - e1wluazgt.com
   - e1yrns9aw.com
@@ -2184,6 +2189,7 @@ domain_suffix_set:
   - egvnfpnb31.com
   - ehcecws.com
   - ehh91kb6ic.com
+  - ehkyqsuth.com
   - ehsf5afviv.com
   - ehvkaakviw.com
   - ei6udchhys.com
@@ -2998,6 +3004,7 @@ domain_suffix_set:
   - ihhuyvugv.com
   - ii1.chajiaotong.com
   - ii4mju7bta.com
+  - ii632z81q4.com
   - iia1.pikacn.com
   - iiahutvaa.com
   - iklparx8i.com
@@ -3840,6 +3847,7 @@ domain_suffix_set:
   - ndd3wvq0cw.com
   - ndhfz9zw2.com
   - ndpfxnu.com
+  - nduvmxrh.com
   - necessitate22.com
   - nehpjdjqbafnvm.com
   - nenlnl.icu
@@ -4084,6 +4092,7 @@ domain_suffix_set:
   - p6q6qpze3f.com
   - p74ugyuur.com
   - p78vz5tcho.com
+  - p7kgoxrho.com
   - p7w3bmhmns.com
   - p8u.hinet.net
   - p8v8ww8rs.com
@@ -4463,6 +4472,7 @@ domain_suffix_set:
   - rdntpbeivqbjhi.com
   - re.taotaosou.com
   - re0rlupcz.com
+  - reception88.com
   - recount57.com
   - rectangle20.com
   - rectangle99.com
@@ -4561,6 +4571,7 @@ domain_suffix_set:
   - rrd14g5o8n.com
   - rrpaafci9i.com
   - rrsxes4oy.com
+  - rrunion.com
   - rrxzhpheqaprva.com
   - rsfzjtdmbmxdfq.com
   - rsrldrnubehntu.com
