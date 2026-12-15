@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 128
+# 规则统计: 129
 
 DOMAIN,004430.xyz
 DOMAIN,1.tracker.eu.org
@@ -52,6 +52,7 @@ DOMAIN,tr.btube3.com
 DOMAIN,tr.burnabyhighstar.com
 DOMAIN,tr.highstar.shop
 DOMAIN,tr.nyacat.pw
+DOMAIN,tr3.ysagin.top
 DOMAIN,tr4ck3r.duckdns.org
 DOMAIN,track3r.site
 DOMAIN,tracker-udp.gbitt.info
