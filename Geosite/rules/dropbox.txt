@@ -1,5 +1,3 @@
-full:dropbox.zendesk.com
-full:paper-attachments.s3.amazonaws.com
 addtodropbox.com
 dash.ai
 db.tt
@@ -23,3 +21,5 @@ dropboxusercontent.com
 getdropbox.com
 hellofax.com
 hellosign.com
+full:dropbox.zendesk.com
+full:paper-attachments.s3.amazonaws.com

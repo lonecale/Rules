@@ -1,6 +1,3 @@
-full:bcovlive-a.akamaihd.net
-full:bcsecure01-a.akamaihd.net
-full:brightcove.imgix.net
 bcove.video
 bcovlive.io
 bcvp0rtal.com
@@ -12,3 +9,6 @@ brightcovecdn.com
 videojs.com
 zencdn.net
 zencoder.com
+full:bcovlive-a.akamaihd.net
+full:bcsecure01-a.akamaihd.net
+full:brightcove.imgix.net

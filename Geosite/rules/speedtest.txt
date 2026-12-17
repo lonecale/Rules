@@ -1,8 +1,8 @@
-full:www.speedtest.net.cdn.cloudflare.net
 cdnst.net
 cellmaps.com
 ekahau.cloud
 ekahau.com
+ookla-speedtest-central.hgconair.hgc.com.hk
 ookla.com
 ooklaserver.net
 pingtest.net
@@ -17,5 +17,5 @@ speedtest.ng
 speedtest.tv
 speedtestcustom.com
 webtest.net
-ookla-speedtest-central.hgconair.hgc.com.hk
+full:www.speedtest.net.cdn.cloudflare.net
 regexp:^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$

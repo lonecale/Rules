@@ -1,9 +1,9 @@
-full:eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com
-full:epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com
+cn.eset.com
 e5.sk
 eset.com
 eset.eu
 eset.sk
 eset.systems
 esetsoftware.com
-cn.eset.com
+full:epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com
+full:eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com

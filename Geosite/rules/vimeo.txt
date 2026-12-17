@@ -1,3 +1,4 @@
+livestream.com
 vhx.tv
 vhxqa1.com
 vhxqa2.com
@@ -13,5 +14,4 @@ vimeocdn.com
 vimeogoods.com
 vimeoondemand.com
 vimeostatus.com
-livestream.com
 regexp:^[0-9]+vod-adaptive\.akamaized\.net$

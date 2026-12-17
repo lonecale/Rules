@@ -2,11 +2,6 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
-      ]
-    },
-    {
       "domain_suffix": [
         "aaplimg.com",
         "apple-cloudkit.com",

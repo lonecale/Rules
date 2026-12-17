@@ -1,4 +1,3 @@
-full:servd-anthropic-website.b-cdn.net
 ant.dev
 anthropic.com
 anthropic.team
@@ -19,3 +18,4 @@ claudestudio.com
 claudeusercontent.com
 full:http-intake.logs.us5.datadoghq.com
 full:o1158394.ingest.us.sentry.io
+full:servd-anthropic-website.b-cdn.net

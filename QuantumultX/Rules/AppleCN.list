@@ -1,7 +1,6 @@
 # 规则名称: AppleCN
-# 规则统计: 10
+# 规则统计: 9
 
-HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,AppleCN
 HOST,api.smoot.apple.cn,AppleCN
 HOST,appleintelligencefeedback.care.apple.com,AppleCN
 HOST,gs-loc-cn.apple.com,AppleCN

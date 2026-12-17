@@ -1,8 +1,7 @@
 # 规则名称: AppleCN
-# 规则统计: 10
+# 规则统计: 9
 
 domain_set:
-  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - api.smoot.apple.cn
   - appleintelligencefeedback.care.apple.com
   - gs-loc-cn.apple.com

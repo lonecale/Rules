@@ -1,7 +1,6 @@
 # 规则名称: ProxyGFW
-# 规则统计: 7959
+# 规则统计: 7958
 
-HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,ProxyGFW
 HOST,ai.google.dev,ProxyGFW
 HOST,aistudio.google.com,ProxyGFW
 HOST,api.githubcopilot.com,ProxyGFW

@@ -1,5 +1,5 @@
-full:client-teamviewer-com.trafficmanager.net
-full:teamviewer.com.cdn.cloudflare.net
+teamviewer.cn
 teamviewer.com
 teamviewer.us
-teamviewer.cn
+full:client-teamviewer-com.trafficmanager.net
+full:teamviewer.com.cdn.cloudflare.net
