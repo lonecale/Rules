@@ -1,20 +1,21 @@
 # 规则名称: BTtrackers
-# 规则统计: 130
+# 规则统计: 131
 
 DOMAIN,004430.xyz
 DOMAIN,1.tracker.eu.org
 DOMAIN,1337.abcvg.info
 DOMAIN,admin.52ywp.com
-DOMAIN,anime-tracker.aruku.kro.kr
 DOMAIN,announce.augrains.com
 DOMAIN,archive.torrentonline.cc
 DOMAIN,bittorrent-tracker.e-n-c-r-y-p-t.net
 DOMAIN,bt1.archive.org
 DOMAIN,bt2.archive.org
 DOMAIN,discover.curiousfacts.blog
+DOMAIN,edgev.duckdns.org
 DOMAIN,evan.im
 DOMAIN,exodus.desync.com
 DOMAIN,explodie.org
+DOMAIN,hidden.torrentonline.cc
 DOMAIN,ht.therarbg.to
 DOMAIN,ipv4announce.sktorrent.eu
 DOMAIN,kolankoalastree.newtrackon.co.nz
@@ -73,6 +74,7 @@ DOMAIN,tracker.edkj.club
 DOMAIN,tracker.evergarden.uk
 DOMAIN,tracker.fastpeer.top
 DOMAIN,tracker.filemail.com
+DOMAIN,tracker.flatuslifir.is
 DOMAIN,tracker.fnix.net
 DOMAIN,tracker.foreverpirates.co
 DOMAIN,tracker.gcrenwp.top
@@ -82,7 +84,6 @@ DOMAIN,tracker.internetwarriors.net
 DOMAIN,tracker.ixuexi.click
 DOMAIN,tracker.jdx3.org
 DOMAIN,tracker.kuroy.me
-DOMAIN,tracker.linvk.com
 DOMAIN,tracker.mywaifu.best
 DOMAIN,tracker.nekomi.cn
 DOMAIN,tracker.nyaa.net
@@ -94,7 +95,6 @@ DOMAIN,tracker.opentrackr.org
 DOMAIN,tracker.openwebtorrent.com
 DOMAIN,tracker.peerfect.org
 DOMAIN,tracker.playground.ru
-DOMAIN,tracker.plx.im
 DOMAIN,tracker.pmman.tech
 DOMAIN,tracker.qingwapt.org
 DOMAIN,tracker.qu.ax
@@ -111,6 +111,7 @@ DOMAIN,tracker.tryhackx.org
 DOMAIN,tracker.vectahosting.eu
 DOMAIN,tracker.wildkat.net
 DOMAIN,tracker.willy.pro
+DOMAIN,tracker.xn--djrq4gl4hvoi.top
 DOMAIN,tracker.yume-hatsuyuki.moe
 DOMAIN,tracker.zhuqiy.com
 DOMAIN,tracker.zhuqiy.dgj055.icu

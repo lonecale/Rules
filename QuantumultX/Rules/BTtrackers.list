@@ -1,20 +1,21 @@
 # 规则名称: BTtrackers
-# 规则统计: 130
+# 规则统计: 131
 
 HOST,004430.xyz,BTtrackers
 HOST,1.tracker.eu.org,BTtrackers
 HOST,1337.abcvg.info,BTtrackers
 HOST,admin.52ywp.com,BTtrackers
-HOST,anime-tracker.aruku.kro.kr,BTtrackers
 HOST,announce.augrains.com,BTtrackers
 HOST,archive.torrentonline.cc,BTtrackers
 HOST,bittorrent-tracker.e-n-c-r-y-p-t.net,BTtrackers
 HOST,bt1.archive.org,BTtrackers
 HOST,bt2.archive.org,BTtrackers
 HOST,discover.curiousfacts.blog,BTtrackers
+HOST,edgev.duckdns.org,BTtrackers
 HOST,evan.im,BTtrackers
 HOST,exodus.desync.com,BTtrackers
 HOST,explodie.org,BTtrackers
+HOST,hidden.torrentonline.cc,BTtrackers
 HOST,ht.therarbg.to,BTtrackers
 HOST,ipv4announce.sktorrent.eu,BTtrackers
 HOST,kolankoalastree.newtrackon.co.nz,BTtrackers
@@ -73,6 +74,7 @@ HOST,tracker.edkj.club,BTtrackers
 HOST,tracker.evergarden.uk,BTtrackers
 HOST,tracker.fastpeer.top,BTtrackers
 HOST,tracker.filemail.com,BTtrackers
+HOST,tracker.flatuslifir.is,BTtrackers
 HOST,tracker.fnix.net,BTtrackers
 HOST,tracker.foreverpirates.co,BTtrackers
 HOST,tracker.gcrenwp.top,BTtrackers
@@ -82,7 +84,6 @@ HOST,tracker.internetwarriors.net,BTtrackers
 HOST,tracker.ixuexi.click,BTtrackers
 HOST,tracker.jdx3.org,BTtrackers
 HOST,tracker.kuroy.me,BTtrackers
-HOST,tracker.linvk.com,BTtrackers
 HOST,tracker.mywaifu.best,BTtrackers
 HOST,tracker.nekomi.cn,BTtrackers
 HOST,tracker.nyaa.net,BTtrackers
@@ -94,7 +95,6 @@ HOST,tracker.opentrackr.org,BTtrackers
 HOST,tracker.openwebtorrent.com,BTtrackers
 HOST,tracker.peerfect.org,BTtrackers
 HOST,tracker.playground.ru,BTtrackers
-HOST,tracker.plx.im,BTtrackers
 HOST,tracker.pmman.tech,BTtrackers
 HOST,tracker.qingwapt.org,BTtrackers
 HOST,tracker.qu.ax,BTtrackers
@@ -111,6 +111,7 @@ HOST,tracker.tryhackx.org,BTtrackers
 HOST,tracker.vectahosting.eu,BTtrackers
 HOST,tracker.wildkat.net,BTtrackers
 HOST,tracker.willy.pro,BTtrackers
+HOST,tracker.xn--djrq4gl4hvoi.top,BTtrackers
 HOST,tracker.yume-hatsuyuki.moe,BTtrackers
 HOST,tracker.zhuqiy.com,BTtrackers
 HOST,tracker.zhuqiy.dgj055.icu,BTtrackers
