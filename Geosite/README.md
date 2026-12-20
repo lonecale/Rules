@@ -703,6 +703,7 @@
 - [google](rules/google.txt)
 - [googlefcm](rules/googlefcm.txt)
 - [goproxy](rules/goproxy.txt)
+- [goqsystem](rules/goqsystem.txt)
 - [gracg](rules/gracg.txt)
 - [grafanalabs](rules/grafanalabs.txt)
 - [grapheneos](rules/grapheneos.txt)
