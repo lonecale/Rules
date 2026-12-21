@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 125
+# 规则统计: 123
 
 no_resolve: true
 domain_set:
@@ -9,6 +9,7 @@ domain_set:
   - admin.52ywp.com
   - anime-tracker.aruku.kro.kr
   - announce.augrains.com
+  - archive.torrentonline.cc
   - bittorrent-tracker.e-n-c-r-y-p-t.net
   - bt1.archive.org
   - bt2.archive.org
@@ -16,7 +17,6 @@ domain_set:
   - evan.im
   - exodus.desync.com
   - explodie.org
-  - hidden.torrentonline.cc
   - ht.therarbg.to
   - ipv4announce.sktorrent.eu
   - kolankoalastree.newtrackon.co.nz
@@ -43,12 +43,11 @@ domain_set:
   - t.overflow.biz
   - t1.hloli.org
   - t1.itrus.su
-  - t1.torrentstream.org
   - t2.itrus.su
   - torrent.tracker.durukanbal.com
   - torrentsmd.com
   - tr.abiir.top
-  - tr.abir.ga
+  - tr.burnabyhighstar.com
   - tr.highstar.shop
   - tr.nyacat.pw
   - tr3.ysagin.top
@@ -80,7 +79,6 @@ domain_set:
   - tracker.gmi.gd
   - tracker.ilibr.org
   - tracker.internetwarriors.net
-  - tracker.iperson.xyz
   - tracker.ixuexi.click
   - tracker.jdx3.org
   - tracker.kuroy.me
@@ -105,7 +103,6 @@ domain_set:
   - tracker.t-rb.org
   - tracker.theoks.net
   - tracker.torrent.eu.org
-  - tracker.torrents.observer
   - tracker.transfur.org
   - tracker.tryhackx.org
   - tracker.vectahosting.eu
@@ -121,6 +118,7 @@ domain_set:
   - tracker3.itzmx.com
   - tracker4.itzmx.com
   - whybother.torrentonline.cc
+  - www.all4nothin.net
   - www.wareztorrent.com
 ip_cidr_set:
   - 207.241.226.111/32

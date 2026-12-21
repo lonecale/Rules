@@ -1058,6 +1058,7 @@
 - [moxing](rules/moxing.txt)
 - [mozilla](rules/mozilla.txt)
 - [mpv](rules/mpv.txt)
+- [mrbeast](rules/mrbeast.txt)
 - [msi](rules/msi.txt)
 - [msn](rules/msn.txt)
 - [mts-ru](rules/mts-ru.txt)
