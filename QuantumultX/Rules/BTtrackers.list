@@ -1,11 +1,10 @@
 # 规则名称: BTtrackers
-# 规则统计: 126
+# 规则统计: 125
 
 HOST,004430.xyz,BTtrackers
 HOST,1.tracker.eu.org,BTtrackers
 HOST,1337.abcvg.info,BTtrackers
 HOST,admin.52ywp.com,BTtrackers
-HOST,anime-tracker.aruku.kro.kr,BTtrackers
 HOST,announce.augrains.com,BTtrackers
 HOST,archive.torrentonline.cc,BTtrackers
 HOST,bittorrent-tracker.e-n-c-r-y-p-t.net,BTtrackers
@@ -16,6 +15,7 @@ HOST,edgev.duckdns.org,BTtrackers
 HOST,evan.im,BTtrackers
 HOST,exodus.desync.com,BTtrackers
 HOST,explodie.org,BTtrackers
+HOST,hidden.torrentonline.cc,BTtrackers
 HOST,ht.therarbg.to,BTtrackers
 HOST,ipv4announce.sktorrent.eu,BTtrackers
 HOST,kolankoalastree.newtrackon.co.nz,BTtrackers
@@ -42,10 +42,12 @@ HOST,t.213891.xyz,BTtrackers
 HOST,t.overflow.biz,BTtrackers
 HOST,t1.hloli.org,BTtrackers
 HOST,t1.itrus.su,BTtrackers
+HOST,t1.torrentstream.org,BTtrackers
 HOST,t2.itrus.su,BTtrackers
 HOST,torrent.tracker.durukanbal.com,BTtrackers
 HOST,torrentsmd.com,BTtrackers
 HOST,tr.abiir.top,BTtrackers
+HOST,tr.abir.ga,BTtrackers
 HOST,tr.burnabyhighstar.com,BTtrackers
 HOST,tr.highstar.shop,BTtrackers
 HOST,tr.nyacat.pw,BTtrackers
@@ -53,7 +55,6 @@ HOST,tr3.ysagin.top,BTtrackers
 HOST,tr4ck3r.duckdns.org,BTtrackers
 HOST,track3r.site,BTtrackers
 HOST,tracker-udp.gbitt.info,BTtrackers
-HOST,tracker.004430.xyz,BTtrackers
 HOST,tracker.23794.top,BTtrackers
 HOST,tracker.7471.top,BTtrackers
 HOST,tracker.aburaya.live,BTtrackers
@@ -83,7 +84,6 @@ HOST,tracker.ixuexi.click,BTtrackers
 HOST,tracker.jdx3.org,BTtrackers
 HOST,tracker.kuroy.me,BTtrackers
 HOST,tracker.mywaifu.best,BTtrackers
-HOST,tracker.nekomi.cn,BTtrackers
 HOST,tracker.nyaa.net,BTtrackers
 HOST,tracker.nyaa.vc,BTtrackers
 HOST,tracker.okade.pro,BTtrackers
@@ -119,7 +119,6 @@ HOST,tracker2.itzmx.com,BTtrackers
 HOST,tracker3.itzmx.com,BTtrackers
 HOST,tracker4.itzmx.com,BTtrackers
 HOST,whybother.torrentonline.cc,BTtrackers
-HOST,www.all4nothin.net,BTtrackers
 HOST,www.wareztorrent.com,BTtrackers
 IP-CIDR,207.241.226.111/32,BTtrackers
 IP-CIDR,207.241.231.226/32,BTtrackers
