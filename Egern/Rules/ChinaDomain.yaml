@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 875
+# 规则统计: 878
 
 domain_set:
   - acg.tv
@@ -95,6 +95,8 @@ domain_suffix_set:
   - 6600.org
   - 66law.cn
   - 71.am.com
+  - 71edge.com
+  - 71edge.net
   - 7766.org
   - 8686c.com
   - 88.com
@@ -812,6 +814,7 @@ domain_suffix_set:
   - wpscdn.com
   - wscn.net
   - wukong.com
+  - wxlivecdn.com
   - x3322.net
   - xhscdn.com
   - xiachufang.com
