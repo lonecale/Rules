@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 125
+# 规则统计: 124
 
 no_resolve: true
 domain_set:
@@ -7,13 +7,13 @@ domain_set:
   - 1.tracker.eu.org
   - 1337.abcvg.info
   - admin.52ywp.com
+  - anime-tracker.aruku.kro.kr
   - announce.augrains.com
   - archive.torrentonline.cc
   - bittorrent-tracker.e-n-c-r-y-p-t.net
   - bt1.archive.org
   - bt2.archive.org
   - discover.curiousfacts.blog
-  - edgev.duckdns.org
   - evan.im
   - exodus.desync.com
   - explodie.org
@@ -50,7 +50,6 @@ domain_set:
   - torrentsmd.com
   - tr.abiir.top
   - tr.abir.ga
-  - tr.burnabyhighstar.com
   - tr.highstar.shop
   - tr.nyacat.pw
   - tr3.ysagin.top
