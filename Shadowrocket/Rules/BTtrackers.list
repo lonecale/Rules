@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 124
+# 规则统计: 126
 
 DOMAIN,004430.xyz
 DOMAIN,1.tracker.eu.org
@@ -12,6 +12,7 @@ DOMAIN,bittorrent-tracker.e-n-c-r-y-p-t.net
 DOMAIN,bt1.archive.org
 DOMAIN,bt2.archive.org
 DOMAIN,discover.curiousfacts.blog
+DOMAIN,edgev.duckdns.org
 DOMAIN,evan.im
 DOMAIN,exodus.desync.com
 DOMAIN,explodie.org
@@ -59,6 +60,7 @@ DOMAIN,tracker.7471.top
 DOMAIN,tracker.aburaya.live
 DOMAIN,tracker.augrains.com
 DOMAIN,tracker.bittor.pw
+DOMAIN,tracker.bluefrog.pw
 DOMAIN,tracker.bunk.im
 DOMAIN,tracker.cn.nyaa.net
 DOMAIN,tracker.corpscorp.online
