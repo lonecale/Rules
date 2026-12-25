@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 121
+# 规则统计: 125
 
 DOMAIN,004430.xyz
 DOMAIN,1.tracker.eu.org
@@ -15,6 +15,7 @@ DOMAIN,edgev.duckdns.org
 DOMAIN,evan.im
 DOMAIN,exodus.desync.com
 DOMAIN,explodie.org
+DOMAIN,hidden.torrentonline.cc
 DOMAIN,ht.therarbg.to
 DOMAIN,ipv4announce.sktorrent.eu
 DOMAIN,kolankoalastree.newtrackon.co.nz
@@ -46,6 +47,7 @@ DOMAIN,t2.itrus.su
 DOMAIN,torrent.tracker.durukanbal.com
 DOMAIN,torrentsmd.com
 DOMAIN,tr.abiir.top
+DOMAIN,tr.abir.ga
 DOMAIN,tr.highstar.shop
 DOMAIN,tr.nyacat.pw
 DOMAIN,tr3.ysagin.top
@@ -69,7 +71,6 @@ DOMAIN,tracker.edkj.club
 DOMAIN,tracker.evergarden.uk
 DOMAIN,tracker.fastpeer.top
 DOMAIN,tracker.filemail.com
-DOMAIN,tracker.flatuslifir.is
 DOMAIN,tracker.fnix.net
 DOMAIN,tracker.foreverpirates.co
 DOMAIN,tracker.gcrenwp.top
@@ -78,8 +79,10 @@ DOMAIN,tracker.ilibr.org
 DOMAIN,tracker.internetwarriors.net
 DOMAIN,tracker.ixuexi.click
 DOMAIN,tracker.jdx3.org
+DOMAIN,tracker.kagami.blog
 DOMAIN,tracker.kuroy.me
 DOMAIN,tracker.mywaifu.best
+DOMAIN,tracker.nekomi.cn
 DOMAIN,tracker.nyaa.net
 DOMAIN,tracker.nyaa.vc
 DOMAIN,tracker.okade.pro
@@ -115,6 +118,7 @@ DOMAIN,tracker2.itzmx.com
 DOMAIN,tracker3.itzmx.com
 DOMAIN,tracker4.itzmx.com
 DOMAIN,whybother.torrentonline.cc
+DOMAIN,www.2600.com
 DOMAIN,www.wareztorrent.com
 IP-CIDR,207.241.226.111/32,no-resolve
 IP-CIDR,207.241.231.226/32,no-resolve

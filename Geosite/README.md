@@ -708,6 +708,7 @@
 - [grafanalabs](rules/grafanalabs.txt)
 - [grapheneos](rules/grapheneos.txt)
 - [gravatar](rules/gravatar.txt)
+- [greatfire-analyzer](rules/greatfire-analyzer.txt)
 - [greatfire](rules/greatfire.txt)
 - [gree](rules/gree.txt)
 - [groq](rules/groq.txt)
