@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4789
+# 规则统计: 4792
 
 domain_set:
   - 0x0.st
@@ -166,6 +166,7 @@ domain_set:
   - assets.cmcmarkets.com
   - assets.codeguru.com
   - assets.codepen.io
+  - assets.coderabbit.ai
   - assets.coinbase.com
   - assets.coingecko.com
   - assets.context.ly
@@ -2177,6 +2178,7 @@ domain_set:
   - media.inhumanity.com
   - media.invisioncic.com
   - media.istockphoto.com
+  - media.jewelfeed.com
   - media.karousell.com
   - media.kit.com
   - media.lantern.io
@@ -3810,6 +3812,7 @@ domain_suffix_set:
   - edgestorewebcdn.azureedge.net
   - eggjs.org
   - ehgt.org
+  - elfsightcdn.com
   - els-cdn.com
   - embedgram.com
   - emotivecdn.io

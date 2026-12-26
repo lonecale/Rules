@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 878
+# 规则统计: 880
 
 domain_set:
   - acg.tv
@@ -502,6 +502,7 @@ domain_suffix_set:
   - ksurl.cn
   - ksyun.com
   - ku6.com
+  - kuaishou.cn
   - kuaishou.com
   - kuaishouzt.com
   - kugou.com
@@ -724,6 +725,7 @@ domain_suffix_set:
   - soulapp.cn
   - speedtest.cn
   - sspai.com
+  - ssrcdn.com
   - staticdn.net
   - steam.clngaa.com
   - steam.ksyna.com
