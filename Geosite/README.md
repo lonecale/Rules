@@ -268,6 +268,7 @@
 - [category-blog-cn](rules/category-blog-cn.txt)
 - [category-bourse-ir](rules/category-bourse-ir.txt)
 - [category-browser-!cn](rules/category-browser-!cn.txt)
+- [category-captcha](rules/category-captcha.txt)
 - [category-cas](rules/category-cas.txt)
 - [category-cdn-!cn](rules/category-cdn-!cn.txt)
 - [category-cdn-cn](rules/category-cdn-cn.txt)
