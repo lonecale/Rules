@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 880
+# 规则统计: 925
 
 domain_set:
   - acg.tv
@@ -7,6 +7,8 @@ domain_set:
   - app.viayoo.com
   - assets1.xboxlive.cn
   - assets2.xboxlive.cn
+  - autopatchcn.bhsr.com
+  - autopatchcn.juequling.com
   - b23.tv
   - cdnstatic.tencentcs.com
   - challenges.cloudflare-cn.com
@@ -22,6 +24,7 @@ domain_set:
   - kms.03k.org
   - lv.queniujq.cn
   - media.cdn.queniuqe.com
+  - mirrors.huaweicloud.com
   - ocsp.globalsign.com
   - ocsp2.globalsign.com
   - res.viayoo.com
@@ -42,6 +45,8 @@ domain_suffix_set:
   - 115img.com
   - 12306.cn
   - 12306.com
+  - 123684.com
+  - 123865.com
   - 123pan.com
   - 126.com
   - 126.net
@@ -113,6 +118,7 @@ domain_suffix_set:
   - ac.cn
   - acfun.cn
   - acgvideo.com
+  - adcdownload.apple.com
   - addlink.cn
   - aicdn.com
   - aicoinstorge.com
@@ -145,11 +151,16 @@ domain_suffix_set:
   - aliyuncs.com
   - aliyundrive.com
   - aliyundrive.net
+  - allawnfs.com
+  - allawnofs.com
   - amap.com
   - amemv.com
   - anjuke.com
   - anticheatexpert.com
   - antpcdn.com
+  - aod.itunes.apple.com
+  - appldnld.apple.com
+  - appldnld.g.aaplimg.com
   - appsimg.com
   - aqara.cn
   - assets.msn.cn
@@ -157,6 +168,7 @@ domain_suffix_set:
   - authing.co
   - autonavi.com
   - awtmt.com
+  - b.c2r.ts.cdn.office.net
   - baidu.cn
   - baidu.com
   - baidubce.com
@@ -229,6 +241,9 @@ domain_suffix_set:
   - cdn-go.cn
   - cdngslb.com
   - cdnjtzy.com
+  - cds-cdn.v.aaplimg.com
+  - cds.apple.com
+  - cdsassets.apple.com
   - changyan.com
   - chaoxing.com
   - chaoxingv.com
@@ -288,12 +303,15 @@ domain_suffix_set:
   - dbankcdn.cn
   - dbankcdn.com
   - dbankcloud.com
+  - dbankedge.cn
+  - dbankedge.net
   - dcarapi.com
   - dcarimg.com
   - dcarlive.com
   - dcarstatic.com
   - dcarvod.com
   - dcloud.io
+  - devstreaming-cdn.apple.com
   - dewu.com
   - dfcfw.com
   - dianping.com
@@ -337,6 +355,12 @@ domain_suffix_set:
   - douyucdn2.cn
   - douyuscdn.com
   - douyutv.com
+  - download.developer.apple.com
+  - download.parallels.cn
+  - download.prss.microsoft.com
+  - download.visualstudio.microsoft.com
+  - download.windowsupdate.com
+  - downloads.prss.microsoft.com
   - dpfile.com
   - duapp.com
   - duba.net
@@ -356,6 +380,7 @@ domain_suffix_set:
   - email.cn
   - etao.com
   - eudic.net
+  - f.c2r.ts.cdn.office.net
   - fang.com
   - feelgood.cn
   - feiliao.com
@@ -441,6 +466,8 @@ domain_suffix_set:
   - hwht.com
   - hwtrip.com
   - hwwt8.com
+  - hycdn.cn
+  - hycdn.com
   - i4.cn
   - ialicdn.com
   - ibreader.com
@@ -457,6 +484,8 @@ domain_suffix_set:
   - ifengimg.com
   - igamecj.com
   - infoq.cn
+  - iosapps.itunes.apple.com
+  - iosapps.itunes.g.aaplimg.com
   - ip138.com
   - ipanda.cn
   - ipanda.com
@@ -546,7 +575,9 @@ domain_suffix_set:
   - meixincdn.com
   - meizu.cn
   - meizu.com
+  - mesu.apple.com
   - mgtv.com
+  - mhystatic.com
   - mi-fds.com
   - mi-idc.com
   - mi-img.com
@@ -571,6 +602,7 @@ domain_suffix_set:
   - msstatic.com
   - mtyun.com
   - mubu.com
+  - mvod.itunes.apple.com
   - mxhichina.com
   - myalicdn.com
   - myapp.com
@@ -587,6 +619,7 @@ domain_suffix_set:
   - netease.im
   - netstatic.net
   - news.cn
+  - nexitech.cn
   - nga.cn
   - ngabbs.com
   - niu.com
@@ -596,6 +629,8 @@ domain_suffix_set:
   - nubia.cn
   - nubia.com
   - oceanengine.com
+  - officecdn.microsoft.com
+  - officecdnmac.microsoft.com
   - officewebapps.cn
   - okr.com
   - oneplus.cn
@@ -614,8 +649,11 @@ domain_suffix_set:
   - oray.net
   - orayimg.com
   - org.cn
+  - oscdn.apple.com
   - oschina.net
   - osgeo.cn
+  - osxapps.itunes.apple.com
+  - osxapps.itunes.g.aaplimg.com
   - ourdvs.com
   - outlook.cn
   - pchome.net
@@ -731,8 +769,13 @@ domain_suffix_set:
   - steam.ksyna.com
   - steamchina.com
   - steamserver.net
+  - storeedge.microsoft.com
+  - streamingaudio.itunes.apple.com
   - suning.cn
   - suning.com
+  - swcdn.apple.com
+  - swcdn.g.aaplimg.com
+  - swdist.apple.com
   - szbdyd.com
   - t.cn
   - t3go.cn
@@ -778,6 +821,8 @@ domain_suffix_set:
   - udqqimg.com
   - unionpay.com
   - upaiyun.com
+  - updates-http.cdn-apple.com
+  - updates.cdn-apple.com
   - upyun.com
   - v-56.com
   - variflight.com
