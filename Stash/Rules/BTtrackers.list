@@ -44,12 +44,12 @@ DOMAIN,t1.hloli.org
 DOMAIN,t1.itrus.su
 DOMAIN,t1.torrentstream.org
 DOMAIN,t2.itrus.su
-DOMAIN,torrent.tracker.durukanbal.com
 DOMAIN,torrentsmd.com
 DOMAIN,tr.abiir.top
+DOMAIN,tr.abir.ga
+DOMAIN,tr.btube3.com
 DOMAIN,tr.highstar.shop
 DOMAIN,tr.nyacat.pw
-DOMAIN,tr3.ysagin.top
 DOMAIN,tr4ck3r.duckdns.org
 DOMAIN,track3r.site
 DOMAIN,tracker-udp.gbitt.info
@@ -63,7 +63,6 @@ DOMAIN,tracker.bunk.im
 DOMAIN,tracker.cn.nyaa.net
 DOMAIN,tracker.corpscorp.online
 DOMAIN,tracker.cyberia.is
-DOMAIN,tracker.dhitechnical.com
 DOMAIN,tracker.dler.com
 DOMAIN,tracker.dler.org
 DOMAIN,tracker.ducks.party
@@ -117,6 +116,7 @@ DOMAIN,tracker2.dler.org
 DOMAIN,tracker2.itzmx.com
 DOMAIN,tracker3.itzmx.com
 DOMAIN,tracker4.itzmx.com
+DOMAIN,v2.iperson.xyz
 DOMAIN,whybother.torrentonline.cc
 DOMAIN,www.wareztorrent.com
 IP-CIDR,207.241.226.111/32,no-resolve
