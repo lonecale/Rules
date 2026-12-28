@@ -1574,6 +1574,7 @@
 - [usersdrive](rules/usersdrive.txt)
 - [uu-chat](rules/uu-chat.txt)
 ## V
+- [v2ex](rules/v2ex.txt)
 - [v2ray](rules/v2ray.txt)
 - [v8](rules/v8.txt)
 - [vancl](rules/vancl.txt)
