@@ -1002,6 +1002,7 @@
 - [mdn](rules/mdn.txt)
 - [meadjohnson](rules/meadjohnson.txt)
 - [mediachinesegroup](rules/mediachinesegroup.txt)
+- [mediascope-ru](rules/mediascope-ru.txt)
 - [medium](rules/medium.txt)
 - [meduza](rules/meduza.txt)
 - [mega](rules/mega.txt)
@@ -1691,6 +1692,7 @@
 - [xunlei](rules/xunlei.txt)
 - [xvideos](rules/xvideos.txt)
 ## Y
+- [yadro](rules/yadro.txt)
 - [yahoo-ads](rules/yahoo-ads.txt)
 - [yahoo](rules/yahoo.txt)
 - [yamibo](rules/yamibo.txt)
