@@ -14,6 +14,7 @@ api-extractor.com
 apihub-internal.cn
 apisof.net
 appcenter.ms
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 appserviceenvironment.cn
@@ -87,6 +88,7 @@ azurecosmosdb.info
 azurecosmosdb.net
 azurecr-test.cn
 azurecr.cn
+azurecr.io
 azuredatabricks.net
 azuredevopslaunch.com
 azuredigitaltwin.com
@@ -246,9 +248,9 @@ ie11.com
 ie8.co
 ie9.com
 imaginecup.pl
-in.applicationinsights.azure.com
 ingads.com
 insiderdevtour.com
+int-azure-api.net
 internetexplorer.co
 internetexplorer.com
 intunewiki.com
@@ -600,6 +602,7 @@ wbd.ms
 what-fan.net
 windows
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
@@ -652,7 +655,6 @@ full:collaborateppe.download.prss.microsoft.com
 full:copilot-telemetry-service.githubusercontent.com
 full:copilot-telemetry.githubusercontent.com
 full:ctldl.windowsupdate.com
-full:dc.applicationinsights.azure.com
 full:dc.services.visualstudio.com
 full:developer.microsoft.com
 full:download.microsoft.com
@@ -673,7 +675,6 @@ full:itacademy.download.prss.microsoft.com
 full:itacademyuat.download.prss.microsoft.com
 full:lex.download.prss.microsoft.com
 full:lexuat.download.prss.microsoft.com
-full:live.applicationinsights.azure.com
 full:mbs.download.prss.microsoft.com
 full:mpnbenefits.download.prss.microsoft.com
 full:mpnbenefitsrtl.download.prss.microsoft.com
@@ -711,3 +712,4 @@ full:vscode.download.prss.microsoft.com
 full:vsmarketplacebadge.apphb.com
 full:vz.download.prss.microsoft.com
 full:windbg.download.prss.microsoft.com
+regexp:^productionresultssa\d+\.blob\.core\.windows\.net$

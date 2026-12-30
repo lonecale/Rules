@@ -925,10 +925,13 @@ adpl.org.hk
 adporn.cc
 adpornu.xyz
 ads-api.duolingo.com
+ads-api.tiktok.com
 ads-pixiv.net
+ads-sg.tiktok.com
 ads-twitter.com
 ads-twitter.com
 ads.sber.ru
+ads.tiktok.com
 ads.viqeo.tv
 ads.yahoo.com
 ads.yandex.ru
@@ -1742,6 +1745,7 @@ analscreen.com
 analtime.org
 analvids.com
 analytics-alv.google.com
+analytics-sg.tiktok.com
 analytics.cloud.unity3d.com
 analytics.facebook.com
 analytics.tiktok.com
@@ -2253,6 +2257,7 @@ applexpo.net
 applezh.com
 applf.com
 applfe.com
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applle.com
@@ -12462,7 +12467,6 @@ imtagram.com
 imtintl.com
 imzog.com
 in-bank.ru
-in.applicationinsights.azure.com
 inaporn.com
 inasian.club
 inbox.ru
@@ -12625,6 +12629,7 @@ instgram.com
 institut-tibetain.org
 instituteofwar.org
 insuyo.xyz
+int-azure-api.net
 intagram.com
 intagrm.com
 intc.com
@@ -16494,6 +16499,7 @@ namethatporn.com
 namethatpornad.com
 namu.wiki
 nan-net.com
+nano.org
 nanopool.org
 nantobank.co.jp
 nanyang.com
@@ -19796,6 +19802,7 @@ regex101.com
 regiongold.com
 registerhulu.com
 registeridm.com
+regprivate.ru
 reiporno.com
 relap.mail.ru
 relateiq.com
@@ -21700,6 +21707,7 @@ starlink.com
 starott.com
 starp2p.com
 starplus.com
+starrails.com
 starship-ent.com
 starsze.icu
 start.com
@@ -23603,6 +23611,7 @@ ustream.tv
 usvimosquito.com
 usvimosquitoproject.com
 utdstc.com
+utopia.cool
 utopianpal.com
 uug22.com
 uug23.com
@@ -24321,6 +24330,7 @@ vmwsalesrewards.com
 vmwservices.com
 vmwxw.com
 vnanchoi.ca
+vneshtbank.ru
 vnet.link
 vnware.net
 voa.gov
@@ -25085,6 +25095,7 @@ wilsoncenter.org
 wimpmusic.com
 windows
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
@@ -26846,6 +26857,7 @@ full:adblogger.vk.ru
 full:adeventtracker.spotify.com
 full:adfstat.yandex.ru
 full:adobeereg.com
+full:ads-api.twitter.com
 full:ads-gate.wildberries.ru
 full:ads-img.mozilla.org
 full:ads-integration.rustore.ru
@@ -26935,7 +26947,6 @@ full:courses.myecnu.org
 full:crl.versign.net
 full:databank.worldbank.org
 full:datarouter.apps.netherrealm.com
-full:dc.applicationinsights.azure.com
 full:dc.services.visualstudio.com
 full:deribit.cdn.prismic.io
 full:deutschewelle.h-cdn.com
@@ -26964,7 +26975,6 @@ full:informer.yandex.ru
 full:licdn.cn.cdn20.com
 full:link.theplatform.com
 full:live-patreon-marketing.pantheonsite.io
-full:live.applicationinsights.azure.com
 full:log.strm.yandex.ru
 full:loyalnost-adv.ozon.ru
 full:marketing-info.wildberries.ru
@@ -27056,6 +27066,8 @@ full:stats.dev.telega.info
 full:stats.rustore.ru
 full:stats.telega.info
 full:stats.vk-portal.net
+full:stats.wordpress.com
+full:stats.wp.com
 full:stdtime.gov.hk
 full:straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 full:supercell.helpshift.com
@@ -27237,3 +27249,4 @@ regexp:^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 regexp:^epicgames-download\d\.akamaized\.net$
 regexp:^ewcdn[0-9]+\.nowe\.com$
 regexp:^hses[1-7]?\.akamaized\.net$
+regexp:^productionresultssa\d+\.blob\.core\.windows\.net$

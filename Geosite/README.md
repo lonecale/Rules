@@ -1436,6 +1436,7 @@
 - [suishouji](rules/suishouji.txt)
 - [sumkoo](rules/sumkoo.txt)
 - [suning](rules/suning.txt)
+- [suno](rules/suno.txt)
 - [supercell](rules/supercell.txt)
 - [supersonic-ads](rules/supersonic-ads.txt)
 - [supersonic](rules/supersonic.txt)

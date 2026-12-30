@@ -839,6 +839,7 @@ applexpo.net
 applezh.com
 applf.com
 applfe.com
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applle.com
@@ -1196,6 +1197,7 @@ azurecosmosdb.info
 azurecosmosdb.net
 azurecr-test.cn
 azurecr.cn
+azurecr.io
 azuredatabricks.net
 azuredevopslaunch.com
 azuredigitaltwin.com
@@ -3359,6 +3361,7 @@ google-analytics.com
 google-syndication.com
 google.ad
 google.ae
+google.ai
 google.al
 google.am
 google.as
@@ -4090,7 +4093,6 @@ impactdesignhub.com
 impermium.com
 imstagram.com
 imtagram.com
-in.applicationinsights.azure.com
 inbox.ru
 indiaipad.com
 infoq.jp
@@ -4157,6 +4159,7 @@ instanttelegram.com
 instaplayer.net
 instastyle.tv
 instgram.com
+int-azure-api.net
 intagram.com
 intagrm.com
 intc.com
@@ -6409,6 +6412,8 @@ summitceo.ru
 sun.com
 sundanceignite2016.com
 sundayready.com
+suno.ai
+suno.com
 supersrv.de
 support-uber.com
 supportfacebook.com
@@ -6983,6 +6988,7 @@ wifi-mx.com
 wifiman.com
 windows
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
@@ -7805,7 +7811,6 @@ full:cstat.apple.com
 full:cstat.cdn-apple.com
 full:ctldl.windowsupdate.com
 full:dartsearch-cn.net
-full:dc.applicationinsights.azure.com
 full:dc.services.visualstudio.com
 full:dc1-cert.ksn.kaspersky-labs.com
 full:dc1-file.ksn.kaspersky-labs.com
@@ -7815,6 +7820,7 @@ full:dc1.ksn.kaspersky-labs.com
 full:dd-cdn.origin-apple.com.akadns.net
 full:dejavu.apple.com
 full:developer.microsoft.com
+full:device-config.pcms.apple.com
 full:devimages-cdn.apple.com
 full:devstreaming-cdn.apple.com
 full:dg-meta.video.google.com
@@ -7995,7 +8001,6 @@ full:ksn-verdict-geo.kaspersky-labs.com
 full:ksn-verdict.geoksn.kaspersky.com
 full:lex.download.prss.microsoft.com
 full:lexuat.download.prss.microsoft.com
-full:live.applicationinsights.azure.com
 full:log.strm.yandex.ru
 full:maps.apple.com
 full:mbs.download.prss.microsoft.com
@@ -8263,5 +8268,6 @@ regexp:.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$
 regexp:.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
 regexp:.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
 regexp:^ewcdn[0-9]+\.nowe\.com$
+regexp:^productionresultssa\d+\.blob\.core\.windows\.net$
 regexp:^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
 regexp:^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
