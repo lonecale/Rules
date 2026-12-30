@@ -1,8 +1,9 @@
 # 规则名称: ChinaDomain
-# 规则统计: 925
+# 规则统计: 930
 
 domain_set:
   - acg.tv
+  - api.deepseek.com
   - app.jianguoyun.com
   - app.viayoo.com
   - assets1.xboxlive.cn
@@ -453,6 +454,7 @@ domain_suffix_set:
   - huawei.cn
   - huawei.com
   - huaweistatic.com
+  - huazhu.com
   - huolala.cn
   - huoshan.com
   - huoshanstatic.com
@@ -464,10 +466,12 @@ domain_suffix_set:
   - hwccpc.cn
   - hwccpc.com
   - hwht.com
+  - hworld.com
   - hwtrip.com
   - hwwt8.com
   - hycdn.cn
   - hycdn.com
+  - hypergryph.com
   - i4.cn
   - ialicdn.com
   - ibreader.com
@@ -731,6 +735,7 @@ domain_suffix_set:
   - sankuai.com
   - saxyit.com
   - segmentfault.com
+  - servicewechat.com
   - sevencdn.com
   - shangri-la.com
   - sharepoint.cn
