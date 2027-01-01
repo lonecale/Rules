@@ -1,5 +1,5 @@
 # 规则名称: BTtrackers
-# 规则统计: 123
+# 规则统计: 126
 
 no_resolve: true
 domain_set:
@@ -7,16 +7,16 @@ domain_set:
   - 1.tracker.eu.org
   - 1337.abcvg.info
   - admin.52ywp.com
+  - announce.augrains.com
   - archive.torrentonline.cc
   - bittorrent-tracker.e-n-c-r-y-p-t.net
   - bt1.archive.org
   - bt2.archive.org
   - discover.curiousfacts.blog
-  - edgev.duckdns.org
   - evan.im
   - exodus.desync.com
   - explodie.org
-  - hidden.torrentonline.cc
+  - freepbx-saltocasa.ddns.net
   - ht.therarbg.to
   - ipv4announce.sktorrent.eu
   - kolankoalastree.newtrackon.co.nz
@@ -58,6 +58,7 @@ domain_set:
   - tracker.2550505.my
   - tracker.7471.top
   - tracker.aburaya.live
+  - tracker.augrains.com
   - tracker.bittor.pw
   - tracker.bluefrog.pw
   - tracker.bunk.im
@@ -77,6 +78,7 @@ domain_set:
   - tracker.gmi.gd
   - tracker.ilibr.org
   - tracker.internetwarriors.net
+  - tracker.iperson.xyz
   - tracker.ixuexi.click
   - tracker.jdx3.org
   - tracker.kagami.blog
@@ -118,6 +120,7 @@ domain_set:
   - tracker2.itzmx.com
   - tracker3.itzmx.com
   - tracker4.itzmx.com
+  - utracker.pbh-btn.com
   - whybother.torrentonline.cc
   - www.wareztorrent.com
 ip_cidr_set:
